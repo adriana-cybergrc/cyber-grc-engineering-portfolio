@@ -21,7 +21,7 @@
 | DB-004 | Medium | Dashboard index contains malformed duplicated Markdown in the Executive GRC section. | `**Path:**### 2. Executive GRC Dashboard` and a GitHub source URL presented as an access link. | Correct heading/path syntax and distinguish source HTML from deployed site. |
 | DB-005 | Medium | Root and project documentation describe the Pages dashboards as live/published without a current deployment check. | Existing README links and publication statements. | Use conditional/unverified deployment language until a successful smoke test is recorded. |
 | DB-006 | Medium | VulnOps KPI labels require careful semantics: records marked Fixed are not independently validated, and SLA compliance only uses open records with defined deadlines. | HTML footnotes and client-side calculation logic. | Preserve these caveats adjacent to the KPIs and document missing-deadline denominator behavior. |
-| DB-007 | Medium | CSV normalization previously mapped unknown status/severity values into defaults, distorting reporting. | Reviewed browser-side normalization and import path; correction now preserves unknown values as `Unrecognized`/`Unclassified`, reports accepted/rejected/normalized/duplicate rows and invalid dates, and prevents substring matches such as `not fixed` from being treated as `Fixed`. | **Code correction applied on the maintenance branch; functional browser/CSV regression tests remain outstanding.** Validate unknown enumerations, blank values, duplicate IDs, malformed quotes, invalid dates, and negative closure phrases before operational use. |
+| DB-007 | Medium | CSV normalization previously mapped unknown status/severity values into defaults, distorting reporting. | Reviewed browser-side normalization and import path; correction now preserves unknown values as `Unrecognized`/`Unclassified`, reports accepted/rejected/normalized/duplicate rows and invalid dates, and prevents substring matches such as `not fixed` from being treated as `Fixed`. | **Code correction applied and covered by automated Node.js regression tests in the maintenance branch.** The tests exercise unknown/blank enumerations, duplicate IDs, quoted delimiters and multiline fields, malformed/empty CSV, invalid dates, missing identifiers, and negative closure phrases. A real-browser end-to-end smoke test remains outstanding. |
 
 ## 3. Dashboard-specific review
 
@@ -42,7 +42,7 @@ Review criteria before operational use:
 2. Display import row counts: accepted, rejected, normalized, and duplicate; the current prototype now displays these counts plus unknown enumerations and invalid dates.
 3. Add source file name and declared data-as-of timestamp; these are not yet captured as provenance metadata.
 4. Make KPI denominators explicit, especially items without due dates and records whose status is not confirmed closed.
-5. Execute browser regression cases for empty files, malformed rows/quotes, quoted delimiters and multiline fields, localized dates, duplicate IDs, unknown enumerations, and negative closure phrases such as `not fixed`.
+5. Keep the automated Node.js regression suite green for empty files, malformed quotes, quoted delimiters and multiline fields, localized dates, duplicate IDs, unknown/blank enumerations, invalid dates, and negative closure phrases such as `not fixed`; add browser-level end-to-end coverage before operational use.
 6. Confirm export preserves filtered records and does not imply verified remediation.
 
 ### Executive GRC Dashboard
@@ -80,4 +80,4 @@ Do not merge or announce the dashboards as repaired until:
 - GitHub Pages deployment succeeds and both public URLs pass a browser smoke test. The current successful deployment is for `main` commit `66d6ceb8e8fbf60713769e947584489a2aace7ab`; the maintenance branch has not been deployed.
 - The final diff is reviewed and approved.
 
-The import-validation correction is committed on the maintenance branch. No browser-based CSV regression test, JavaScript syntax check, or Pages deployment test is claimed as executed by this document.
+The import-validation correction is committed on the maintenance branch. Automated Node.js CSV regression tests and inline JavaScript syntax validation are part of the repository workflow; a real-browser end-to-end test and Pages deployment test are not claimed as executed by this document.
