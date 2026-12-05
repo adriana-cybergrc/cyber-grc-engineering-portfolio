@@ -21,7 +21,7 @@
 | DB-004 | Medium | Dashboard index contains malformed duplicated Markdown in the Executive GRC section. | `**Path:**### 2. Executive GRC Dashboard` and a GitHub source URL presented as an access link. | Correct heading/path syntax and distinguish source HTML from deployed site. |
 | DB-005 | Medium | Root and project documentation describe the Pages dashboards as live/published without a current deployment check. | Existing README links and publication statements. | Use conditional/unverified deployment language until a successful smoke test is recorded. |
 | DB-006 | Medium | VulnOps KPI labels require careful semantics: records marked Fixed are not independently validated, and SLA compliance only uses open records with defined deadlines. | HTML footnotes and client-side calculation logic. | Preserve these caveats adjacent to the KPIs and document missing-deadline denominator behavior. |
-| DB-007 | Medium | CSV normalization can map unknown status/severity values into defaults, which can distort reporting if source values are unexpected. | Browser-side normalization functions. | Add an import validation/exception summary before operational use; do not silently treat unknown status as Open or unknown severity as Medium. |
+| DB-007 | Medium | CSV normalization previously mapped unknown status/severity values into defaults, distorting reporting. | Reviewed browser-side normalization and import path; correction now preserves unknown values as `Unrecognized`/`Unclassified`, reports accepted/rejected/normalized/duplicate rows and invalid dates, and prevents substring matches such as `not fixed` from being treated as `Fixed`. | **Code correction applied on the maintenance branch; functional browser/CSV regression tests remain outstanding.** Validate unknown enumerations, blank values, duplicate IDs, malformed quotes, invalid dates, and negative closure phrases before operational use. |
 
 ## 3. Dashboard-specific review
 
@@ -38,12 +38,12 @@ Known boundaries:
 - Scanner severity is not equivalent to business risk.
 
 Review criteria before operational use:
-1. Validate mandatory identifiers, severity/status enumerations, date formats, and duplicate handling.
-2. Display import row counts: accepted, rejected, normalized, and duplicate.
-3. Display source file name, import timestamp, and declared data-as-of timestamp.
-4. Make KPI denominators explicit, especially items without due dates.
-5. Test empty files, malformed rows, quoted delimiters, localized dates, duplicate IDs, and unknown enumerations.
-6. Confirm export preserves the filtered records and does not imply verified remediation.
+1. Validate mandatory asset/CVE fields, severity/status enumerations, date formats, and duplicate handling.
+2. Display import row counts: accepted, rejected, normalized, and duplicate; the current prototype now displays these counts plus unknown enumerations and invalid dates.
+3. Add source file name and declared data-as-of timestamp; these are not yet captured as provenance metadata.
+4. Make KPI denominators explicit, especially items without due dates and records whose status is not confirmed closed.
+5. Execute browser regression cases for empty files, malformed rows/quotes, quoted delimiters and multiline fields, localized dates, duplicate IDs, unknown enumerations, and negative closure phrases such as `not fixed`.
+6. Confirm export preserves filtered records and does not imply verified remediation.
 
 ### Executive GRC Dashboard
 
@@ -80,4 +80,4 @@ Do not merge or announce the dashboards as repaired until:
 - GitHub Pages deployment succeeds and both public URLs pass a browser smoke test. The current successful deployment is for `main` commit `66d6ceb8e8fbf60713769e947584489a2aace7ab`; the maintenance branch has not been deployed.
 - The final diff is reviewed and approved.
 
-No application test or Pages deployment test is claimed as executed by this document.
+The import-validation correction is committed on the maintenance branch. No browser-based CSV regression test, JavaScript syntax check, or Pages deployment test is claimed as executed by this document.
