@@ -31,4 +31,4 @@ The GitHub Pages URLs have not been verified as reachable in the current review.
 - A record marked Fixed is not independently validated by VulnOps.
 - Scanner severity is not equivalent to business risk.
 - The prototypes do not replace source scanners, formal risk acceptance, or controlled remediation workflows.
-- Review [Dashboard and Publication Review R0.1](../../../../docs/DASHBOARD_PUBLICATION_REVIEW_R0.1.md) before claiming operational readiness.
+- Review [Dashboard and Publication Review R0.1](../../../docs/DASHBOARD_PUBLICATION_REVIEW_R0.1.md) before claiming operational readiness.
