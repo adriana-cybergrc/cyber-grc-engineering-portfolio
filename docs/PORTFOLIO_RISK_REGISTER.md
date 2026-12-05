@@ -69,8 +69,8 @@ The schema is a design proposal. It does not imply a database, workflow, or scor
 
 | Review item | State |
 |---|---|
-| Inventory structure | Drafted for review |
-| Scenario descriptions | Proposed; validate against current portfolio scope |
+| Inventory structure | Approved by user for portfolio documentation |
+| Scenario descriptions | Approved by user for the current portfolio scope |
 | Likelihood and impact scales | Not approved |
 | Inherent ratings | Not assessed |
 | Control effectiveness | Not assessed |
@@ -80,4 +80,4 @@ The schema is a design proposal. It does not imply a database, workflow, or scor
 | Named owners | Not assigned |
 | Next review | Required before adoption |
 
-**Approval rule:** no rating, residual-risk reduction, risk acceptance, or statement of appetite is implied by this draft. Update the document only with evidence-backed assessment and accountable review.
+**Approval boundary:** approval covers the inventory structure and the ten scenario descriptions for portfolio documentation. It does not approve likelihood/impact scales, ratings, control effectiveness, residual-risk reduction, appetite/tolerance, treatment plans, named ownership, or risk acceptance. Those remain unassessed or unassigned until supported by evidence and accountable review.
