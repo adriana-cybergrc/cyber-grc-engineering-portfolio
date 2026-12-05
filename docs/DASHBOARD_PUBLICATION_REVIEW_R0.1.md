@@ -17,7 +17,7 @@
 |---|---|---|---|---|
 | DB-001 | High | Executive GRC HTML is a static snapshot from Run 6 (2026-10-23), not a live dashboard. | HTML embeds fixed KPI values, fixed historical rows, and the Run 6 timestamp. | Clearly label it as a dated historical snapshot until a reproducible export pipeline is wired and the snapshot is regenerated from a verified execution. |
 | DB-002 | High | A later lab context references Run 9 (2026-10-27), but no matching export was verified in the repository during this review. | Existing dashboard still presents Run 6. | Do not replace metrics with remembered values. Obtain and reconcile Run 9 source outputs before updating KPI values. |
-| DB-003 | High | GitHub Pages URLs could not be independently opened during this review. | Both dashboard URLs returned an inaccessible result in external page inspection; repository source HTML files exist. | Verify Pages configuration, build/deployment status, deployed commit, and HTTP response from a browser after publication. Until then, present source-file links as fallback and label live deployment unverified. |
+| DB-003 | High | GitHub Pages deployment is enabled and the latest recorded deployment succeeded, but public HTTP reachability remains unverified. | Repository metadata reports `has_pages=true`. Pages workflow run `47465962739` completed successfully, including `build`, `deploy`, and `report-build-status`; deployed source commit was `66d6ceb8e8fbf60713769e947584489a2aace7ab` (`main`). External inspection could not open the expected site/dashboard URLs; the execution environment also could not resolve the domain. | Preserve source links as fallback. Validate the exact public URLs with a normal browser/HTTP client and confirm the deployed artifact. Do not infer a Pages outage from an inaccessible inspection result, and do not claim the portal is repaired yet. |
 | DB-004 | Medium | Dashboard index contains malformed duplicated Markdown in the Executive GRC section. | `**Path:**### 2. Executive GRC Dashboard` and a GitHub source URL presented as an access link. | Correct heading/path syntax and distinguish source HTML from deployed site. |
 | DB-005 | Medium | Root and project documentation describe the Pages dashboards as live/published without a current deployment check. | Existing README links and publication statements. | Use conditional/unverified deployment language until a successful smoke test is recorded. |
 | DB-006 | Medium | VulnOps KPI labels require careful semantics: records marked Fixed are not independently validated, and SLA compliance only uses open records with defined deadlines. | HTML footnotes and client-side calculation logic. | Preserve these caveats adjacent to the KPIs and document missing-deadline denominator behavior. |
@@ -60,7 +60,7 @@ Review criteria:
 
 ## 4. GitHub Pages publication verification
 
-Repository source presence is not proof that GitHub Pages is configured or deployed. Before claiming a working portal, record:
+Repository metadata confirms GitHub Pages is enabled (`has_pages=true`). The latest visible Pages workflow run before this review is `47465962739`, completed successfully on `main` at `2026-12-05T02:11:35Z`. Its build and deploy jobs both succeeded. The source commit associated with that deployment was `66d6ceb8e8fbf60713769e947584489a2aace7ab`. This confirms a successful deployment event, but not that the current public route responds correctly or that the new review branch is deployed. Before claiming a working portal, record:
 - Pages source (GitHub Actions or branch/folder).
 - Workflow/build run ID and conclusion, if Actions-based.
 - Commit SHA deployed.
@@ -68,7 +68,7 @@ Repository source presence is not proof that GitHub Pages is configured or deplo
 - HTTP status and browser smoke-test result for both dashboards.
 - Whether the deployed artifact matches the reviewed branch commit.
 
-External page inspection could not access either Pages URL during this review. This is not sufficient to determine whether Pages is disabled, a deployment is failing, or the inspection environment cannot reach the site. The deployment root cause remains **unconfirmed**.
+External page inspection could not access either the site root or the expected dashboard URLs. A direct request from the execution container also failed at DNS resolution, so this environment could not perform an HTTP status check. The successful Pages workflow means it is inaccurate to state that deployment itself is failing. The remaining issue is public route/HTTP/browser verification; its root cause remains **unconfirmed**.
 
 ## 5. Release gate
 
@@ -77,7 +77,7 @@ Do not merge or announce the dashboards as repaired until:
 - HTML/JavaScript syntax checks pass.
 - CSV import and KPI calculation test cases pass.
 - Executive snapshot values are reconciled to a specific execution.
-- GitHub Pages deployment succeeds and both public URLs pass a browser smoke test.
+- GitHub Pages deployment succeeds and both public URLs pass a browser smoke test. The current successful deployment is for `main` commit `66d6ceb8e8fbf60713769e947584489a2aace7ab`; the maintenance branch has not been deployed.
 - The final diff is reviewed and approved.
 
 No application test or Pages deployment test is claimed as executed by this document.
