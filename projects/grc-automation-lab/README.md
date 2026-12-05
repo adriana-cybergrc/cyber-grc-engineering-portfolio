@@ -12,17 +12,17 @@ The lab brings together executive reporting prototypes and practical approaches 
 
 ### 1. GRC Executive Dashboard
 
-[Open the GRC Executive Dashboard](https://adriana-cybergrc.github.io/cyber-grc-engineering-portfolio/projects/grc-automation-lab/dashboards/grc-executive/grc_executive_dashboard.html)
+[View the GRC Executive Dashboard HTML source](https://github.com/adriana-cybergrc/cyber-grc-engineering-portfolio/blob/main/projects/grc-automation-lab/dashboards/grc-executive/grc_executive_dashboard.html)
 
 An executive reporting prototype focused on GRC visibility and management-level indicators.
 
 ### 2. Vulnerability Management Executive Dashboard
 
-[Open the Vulnerability Management Executive Dashboard](https://adriana-cybergrc.github.io/cyber-grc-engineering-portfolio/projects/grc-automation-lab/dashboards/vulnerability-management/vulnerability_executive_dashboard.html)
+[View the Vulnerability Management Dashboard HTML source](https://github.com/adriana-cybergrc/cyber-grc-engineering-portfolio/blob/main/projects/grc-automation-lab/dashboards/vulnerability-management/vulnerability_executive_dashboard.html)
 
 A browser-based prototype that transforms imported vulnerability records into management indicators and filtered operational views.
 
-The dashboards are published through GitHub Pages. Use synthetic data for public demonstrations; do not upload confidential or production vulnerability records.
+The HTML source files are present in the repository. GitHub Pages reachability and the deployed commit are currently unverified; do not describe the live portal as available until a deployment and browser smoke test pass. Use synthetic data for public demonstrations; do not upload confidential or production vulnerability records.
 
 ## Current Capabilities
 
@@ -35,11 +35,11 @@ The dashboards are published through GitHub Pages. Use synthetic data for public
 - Export data and generate print-friendly reports.
 - Present summarized indicators to support management discussions.
 
-Displayed results depend on the imported records and the dashboard's implemented calculation rules.
+Displayed results depend on imported records, field mappings, normalization rules, and the dashboard's implemented calculations. Unknown status/severity values and missing dates require validation before operational interpretation.
 
 ### GRC Executive Dashboard
 
-The GRC dashboard is a separate executive reporting prototype. Its specific indicators and functionality should be assessed against the published implementation rather than inferred from the vulnerability dashboard.
+The GRC dashboard is a separate static HTML reporting snapshot, not a live data connection. The current source embeds Run 6 (2026-10-23) and must be treated as historical until its KPIs are regenerated and reconciled against an authoritative execution.
 
 ## Reference Workflow
 
