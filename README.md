@@ -437,6 +437,6 @@ This is an independent educational, engineering, and research portfolio. It is n
 
 **Governance that guides decisions. Engineering that makes controls actionable. Evidence that makes outcomes verifiable.**
 
-[Explore the repository](https://github.com/adriana-cybergrc/cyber-grc-engineering-portfolio) · [Open GRC Executive Dashboard](https://adriana-cybergrc.github.io/cyber-grc-engineering-portfolio/projects/grc-automation-lab/dashboards/grc-executive/grc_executive_dashboard.html) · [View Vulnerability Management Dashboard source](https://github.com/adriana-cybergrc/cyber-grc-engineering-portfolio/blob/main/projects/grc-automation-lab/dashboards/vulnerability-management/vulnerability_executive_dashboard.html)
+[Explore the repository](https://github.com/adriana-cybergrc/cyber-grc-engineering-portfolio) · [View GRC Executive Dashboard source](https://github.com/adriana-cybergrc/cyber-grc-engineering-portfolio/blob/main/projects/grc-automation-lab/dashboards/grc-executive/grc_executive_dashboard.html) · [View Vulnerability Management Dashboard source](https://github.com/adriana-cybergrc/cyber-grc-engineering-portfolio/blob/main/projects/grc-automation-lab/dashboards/vulnerability-management/vulnerability_executive_dashboard.html)
 
 *Cyber GRC Engineering Portfolio · Learn · Build · Validate · Improve*
