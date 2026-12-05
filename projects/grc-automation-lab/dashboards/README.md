@@ -1,61 +1,34 @@
 # Cyber GRC Engineering — Dashboards
 
-This directory contains dashboard demonstrations for cybersecurity governance, risk oversight, and vulnerability management.
+This directory contains standalone reporting prototypes. Repository HTML files are source artifacts; they are not evidence that GitHub Pages is currently deployed.
 
-## Available Dashboards
+## 1. Vulnerability Management — VulnOps
 
-### 1. Vulnerability Management — VulnOps
+**Source:** `vulnerability-management/vulnerability_executive_dashboard.html`
 
-**Path:** `vulnerability-management/vulnerability_executive_dashboard.html`
+[View VulnOps HTML source](https://github.com/adriana-cybergrc/cyber-grc-engineering-portfolio/blob/main/projects/grc-automation-lab/dashboards/vulnerability-management/vulnerability_executive_dashboard.html)
 
-An interactive, standalone dashboard for vulnerability management oversight.
+The browser prototype supports CSV import/export, filters, executive indicators, summaries, inventory search, and print. It uses fictional initial records and processes imported files locally.
 
-Features include:
-- KPIs for open vulnerabilities, critical findings, overdue SLAs, SLA compliance, and fixed items.
-- Filtering by country, severity, remediation status, owner, and deadline.
-- Visual analysis of severity, country distribution, remediation responsibility, and operational status.
-- Searchable vulnerability inventory.
-- CSV import and filtered CSV export.
-- Print-friendly reporting.
+See [Vulnerability Management README](vulnerability-management/README.md) for data contract, metric semantics, and limitations.
 
-[Open the Vulnerability Management Dashboard](vulnerability-management/vulnerability_executive_dashboard.html)
+## 2. Executive GRC Dashboard
 
-See the [Vulnerability Management README](vulnerability-management/README.md) for usage instructions, limitations, and governance considerations.
+**Source:** `grc-executive/grc_executive_dashboard.html`
 
-### 2. Executive GRC Dashboard
+[View Executive GRC HTML source](https://github.com/adriana-cybergrc/cyber-grc-engineering-portfolio/blob/main/projects/grc-automation-lab/dashboards/grc-executive/grc_executive_dashboard.html)
 
-**Path:**### 2. Executive GRC Dashboard
+**Snapshot warning:** the current HTML embeds a historical Run 6 snapshot dated 2026-10-23. It is not live data and has not been reconciled to the later Run 9 context. Do not use its displayed counts as current management indicators.
 
-**Access the [Executive GRC Dashboard](https://github.com/adriana-cybergrc/cyber-grc-engineering-portfolio/blob/main/projects/grc-automation-lab/dashboards/grc-executive/grc_executive_dashboard.html).**
+## Publication status
 
-An executive dashboard for monitoring Governance, Risk, and Compliance (GRC) indicators, with a focus on management visibility, traceability, and informed decision-making.
+The GitHub Pages URLs have not been verified as reachable in the current review. The source HTML files are available in the repository, but the deployed site, Pages configuration, and deployed commit remain unconfirmed. Treat public dashboard URLs as unavailable until a successful deployment and browser smoke test are recorded.
 
-**Key Features**
+## Governance and security
 
-- Consolidation of evaluated controls and reported findings.
-- Analysis of recurring findings and severity distribution.
-- Monitoring of evidence issues and overdue remediation tasks.
-- Tracking of formal remediation validation status.
-- Execution history and comparison of analytical results.
-
-**Architecture and Data Updates**
-
-The dashboard is delivered as a standalone HTML file. Analytical processing is performed by `src/grc_dashboard.py`, using CSV files as input sources. The displayed information depends on the available input data and the analytical execution used to generate the published version.
-
-**Limitations and Governance Controls**
-
-This demonstration uses synthetic data. Operational indicators must not be interpreted as formally validated remediation records unless supporting evidence, verification results, and traceable records are available. The dashboard supports monitoring and management analysis but does not replace a controlled remediation workflow or formal audit mechanisms.
-## Governance and Security
-
-These dashboards support monitoring and decision-making; they do not replace a vulnerability management platform, formal risk acceptance, or a controlled remediation workflow.
-
-A production implementation should establish:
-- Risk-based remediation SLAs and escalation criteria.
-- Accountable remediation owners.
-- Evidence retention and independent validation of remediation.
-- Data quality checks, traceability, and audit logging.
-- Appropriate access controls and protection of confidential information.
-
-No direct Tenable API integration is implemented in the vulnerability dashboard. Do not publish credentials, internal hostnames, IP addresses, exploitable vulnerability details, or confidential organizational data.
-
-Use sanitized datasets in public portfolio demonstrations.
+- Use only synthetic or appropriately sanitized data.
+- Do not upload production vulnerability exports, secrets, internal hostnames/IPs, personal data, supplier details, or confidential audit evidence.
+- A record marked Fixed is not independently validated by VulnOps.
+- Scanner severity is not equivalent to business risk.
+- The prototypes do not replace source scanners, formal risk acceptance, or controlled remediation workflows.
+- Review [Dashboard and Publication Review R0.1](../../../../docs/DASHBOARD_PUBLICATION_REVIEW_R0.1.md) before claiming operational readiness.
