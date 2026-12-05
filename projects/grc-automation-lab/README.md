@@ -18,11 +18,11 @@ An executive reporting prototype focused on GRC visibility and management-level 
 
 ### 2. Vulnerability Management Executive Dashboard
 
-[View the Vulnerability Management Dashboard HTML source](https://github.com/adriana-cybergrc/cyber-grc-engineering-portfolio/blob/main/projects/grc-automation-lab/dashboards/vulnerability-management/vulnerability_executive_dashboard.html)
+[Open VulnOps on GitHub Pages](https://adriana-cybergrc.github.io/cyber-grc-engineering-portfolio/projects/grc-automation-lab/dashboards/vulnerability-management/vulnerability_executive_dashboard.html) (expected route; HTTP not verified) · [View HTML source](https://github.com/adriana-cybergrc/cyber-grc-engineering-portfolio/blob/main/projects/grc-automation-lab/dashboards/vulnerability-management/vulnerability_executive_dashboard.html)
 
 A browser-based prototype that transforms imported vulnerability records into management indicators and filtered operational views.
 
-The HTML source files are present in the repository. GitHub Pages reachability and the deployed commit are currently unverified; do not describe the live portal as available until a deployment and browser smoke test pass. Use synthetic data for public demonstrations; do not upload confidential or production vulnerability records.
+The HTML source files are present in the repository. GitHub Pages is enabled and the latest deployment of `main` succeeded at commit `66d6ceb8e8fbf60713769e947584489a2aace7ab` (workflow `47465962739`). Public HTTP/browser reachability is not independently verified, and the maintenance branch has not been deployed. Use synthetic data for public demonstrations; do not upload confidential or production vulnerability records.
 
 ## Current Capabilities
 
