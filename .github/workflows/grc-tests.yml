@@ -39,6 +39,12 @@ jobs:
           python-version: "3.13"
       - name: Verify Python
         run: python --version
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Run VulnOps CSV regression tests
+        run: node --test projects/grc-automation-lab/dashboards/vulnerability-management/tests/test_vulnops_csv.js
       - name: Run GRC Automation Lab tests
         run: python -W error::ResourceWarning -m unittest discover -s projects/grc-automation-lab/tests -v
       - name: Run Cyber GRC Risk Register tests
