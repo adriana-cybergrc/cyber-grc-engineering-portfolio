@@ -72,7 +72,7 @@ Não são fornecidos dados reais de incidentes, perdas, sanções, indisponibili
 **Fonte:** fixture sintético; nenhum documento-fonte real.
 
 | Obligation ID | Fonte fictícia | Processo | Requisito resumido sintético | Revisão | obligation_responsible_type | obligation_responsible_value |
-|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
 | OBL-001 | SRC-POL-001 — Política Corporativa de Governança | Governança corporativa | Manter inventário central de obrigações e registrar alterações relevantes | Trimestral | UNCLASSIFIED | Secretaria de Governança |
 | OBL-002 | SRC-STD-002 — Padrão Interno de Gestão de Fornecedores | Compras | Registrar critérios de governança aplicáveis a fornecedores críticos antes da contratação e em revisões definidas | Semestral | UNCLASSIFIED | Compras |
 | OBL-003 | SRC-STD-003 — Padrão Interno de Planejamento de Produção | Planejamento de produção | Manter responsabilidades documentadas para revisar requisitos de governança que afetem o planejamento | Trimestral | UNCLASSIFIED | Planejamento de Produção |
@@ -97,7 +97,7 @@ Observações:
 ### 4.1 Vínculos registrados
 
 | Mapping ID | Obligation ID | Control Requirement ID | Requisito sintético | control_requirement_owner_type | control_requirement_owner_value | Estado documental |
-|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
 | MAP-001 | OBL-001 | CTR-001 | Manter inventário central com identificador, fonte, processo, responsável e data de revisão | ROLE | Analista de Governança de Controles | Linked |
 | MAP-002 | OBL-002 | CTR-002 | Registrar avaliação de governança de fornecedor e responsável pela revisão antes da contratação | ORG_UNIT | Escritório de Controles | Linked |
 | MAP-003 | OBL-003 | CTR-003 | Registrar revisão de requisitos de governança que afetem o planejamento de produção | ROLE | Especialista de Planejamento de Produção | Linked |
@@ -361,6 +361,6 @@ Congelamento estabiliza o fixture para uma rodada de calibração. Não signific
 | 0.2.5.1 | Corrige a identificação da versão no cabeçalho do checklist de prontidão; nenhuma alteração semântica ou de dados |
 | 0.2.6 | Ajusta as proposições da Seção 10: limita a tradução documental a quatro obrigações com vínculos registrados e descreve EV-04 como um único evento de revisão; explicita que não se demonstram adequação/cobertura integral/eficácia dos controles nem recorrência/cumprimento da periodicidade/eficácia da revisão |
 | 0.2.7 | Incorpora REV-CR001-17 a REV-CR001-27: limita a afirmação sobre obrigações à existência de registro sintético com seis entradas; restringe a situação de pendência ao estado documentado em EV-04; distingue `In analysis` (EV-02) de `Pending translation` (EV-04); descreve EV-03 sem alegar fidelidade a fonte original; limita ACT-001 ao estado `Closed` registrado e explicita seu vínculo com OBL-005; separa REV-ACT-01 de ACT-001 sem presumir identidade; harmoniza “inventário” para “registro sintético de obrigações” quando se refere a EV-01; delimita EV-06 a incidentes, sanções, perdas e exceções vinculados a OBL-001 a OBL-006; atualiza os limites inferenciais e o checklist |
-| 0.2.8 | Incorpora REV-CR001-28 e REV-CR001-29: adiciona newline final para higiene de versionamento e harmoniza a descrição do escopo incluído na Seção 1 com a delimitação de EV-06; nenhuma alteração nos dados ou relações sintéticas |
+| 0.2.8 | Incorpora REV-CR001-28 e REV-CR001-29: adiciona newline final para higiene de versionamento e harmoniza a descrição do escopo incluído na Seção 1 com a delimitação de EV-06; nenhuma alteração nos dados ou relações sintéticas; corrige a estrutura Markdown de duas tabelas para alinhar a quantidade de colunas |
 
 **Fim do pacote v0.2.8 — Corrected Candidate, não congelado.**
