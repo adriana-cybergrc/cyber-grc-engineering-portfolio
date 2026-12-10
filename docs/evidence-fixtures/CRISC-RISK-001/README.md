@@ -19,10 +19,11 @@ All organization names, source identifiers, obligation records, control requirem
 
 | File | Language | Role |
 |---|---|---|
-| [English canonical edition](CRISC-RISK-001_CR-001_Synthetic_Evidence_Pack_v0.2.8_EN.md) | English | v0.2.8 Corrected Candidate |
-| [Brazilian Portuguese localized edition](CRISC-RISK-001_CR-001_Synthetic_Evidence_Pack_v0.2.8_PT-BR.md) | Brazilian Portuguese | v0.2.8 Corrected Candidate |
+| [English canonical edition](CRISC-RISK-001_CR-001_Synthetic_Evidence_Pack_v0.2.8_EN.md) | English | v0.2.8 frozen calibration baseline |
+| [Brazilian Portuguese localized edition](CRISC-RISK-001_CR-001_Synthetic_Evidence_Pack_v0.2.8_PT-BR.md) | Brazilian Portuguese | v0.2.8 frozen calibration baseline |
+| [Calibration freeze record](CALIBRATION_FREEZE_RECORD_v0.2.8.md) | English | Governance decision, scope, and SHA-256 integrity identifiers |
 
-The English edition is canonical for repository documentation. The PT-BR source is retained as the localized edition. Both complete editions are included in this branch. The English text is a translation of the PT-BR v0.2.8 source; it must preserve the same identifiers, record values, relationships, status semantics, and inferential limitations, without strengthening or broadening any proposition. The final semantic-equivalence review remains a publication gate and must be completed before release.
+The English edition is canonical for repository documentation. The PT-BR source is retained as the localized edition. Both editions are frozen together as one calibration baseline. The freeze record identifies the exact distributed file contents by SHA-256.
 
 ## Interpretation constraints
 
@@ -43,18 +44,23 @@ The references in [REFERENCES.md](REFERENCES.md) provide public context for risk
 
 NIST publications are guidance and reference material. ISO standards are copyrighted standards whose full requirements must be consulted from authorized sources. ISACA's CRISC page describes a professional credential; the fixture's use of a CRISC-oriented label does not imply ISACA endorsement, certification, or validation.
 
-## Status and release gates
+## Status and calibration freeze
 
-Current artifact status: **Corrected Candidate**. This branch is a publication-preparation candidate, not a public release. The English canonical and PT-BR localized editions are both present. Publication state, owner approval, and calibration freeze are separate governance dimensions.
+Current governance state: **FROZEN FOR CALIBRATION** for the exact v0.2.8 English canonical and PT-BR localized files. The freeze was explicitly authorized by the package owner on 2026-12-10 after publication of the exact version. See [CALIBRATION_FREEZE_RECORD_v0.2.8.md](CALIBRATION_FREEZE_RECORD_v0.2.8.md) for the frozen file hashes, decision basis, scope, and change-control requirements.
 
-A public repository copy does not itself mean that the fixture has been approved for calibration. The exact version must receive explicit owner approval before it can be marked **FROZEN FOR CALIBRATION**. Any content change after approval requires a new version, a new integrity hash, and a new explicit decision.
+The phrase `Corrected Candidate` retained inside the fixture files is the artifact's historical content classification; it does not override the later governance decision freezing those exact file bytes. The freeze does not extend to the broader CRISC-RISK-001 method, scoring anchors, or institutional risk appetite.
+
+Calibration execution has **not started**. The freeze establishes a stable input baseline; it does not claim that assessor responses have been collected, agreement has been measured, or calibration criteria have been met.
+
+Any change to either frozen fixture edition requires a new version, new integrity hashes, a changelog entry, and a new explicit owner approval before freezing. Do not edit the v0.2.8 files in place.
 
 ## Reproduction and safe use
 
 1. Read the complete fixture before interpreting individual records.
 2. Preserve all identifiers and source-to-claim boundaries.
-3. Do not add real organizational evidence or personal data to this public demonstration.
-4. Record any derived interpretation with its supporting record and limitations.
-5. Do not describe the fixture as audit evidence, an operational control environment, or a validated CRISC method.
+3. Distribute the exact frozen editions and retain the associated integrity identifiers.
+4. Do not add real organizational evidence or personal data to this public demonstration.
+5. Record any derived interpretation with its supporting record and limitations.
+6. Do not describe the fixture as audit evidence, an operational control environment, or a validated CRISC method.
 
 See the portfolio's [standards and publication principles](../../PORTFOLIO_STANDARDS.md) for broader artifact governance requirements.
