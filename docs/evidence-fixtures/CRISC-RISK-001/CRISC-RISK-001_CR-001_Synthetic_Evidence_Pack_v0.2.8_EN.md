@@ -71,7 +71,7 @@ No real data on incidents, losses, sanctions, unavailability, or external audits
 **Version:** REG-OBL-v1  
 **Source:** synthetic fixture; no actual source document.
 
-| Obligation ID | Fictional source | Process | Synthetic summarized requirement | Review | obligation_responsible_type | obligation_responsible_value |
+| Obligation ID | Fictional source | Process | Synthetic summarized requirement | Review frequency | obligation_responsible_type | obligation_responsible_value |
 |---|---|---|---|---|---|---|
 | OBL-001 | SRC-POL-001 — Corporate Governance Policy | Corporate governance | Maintain a central obligation inventory and record relevant changes | Quarterly | UNCLASSIFIED | Governance Office |
 | OBL-002 | SRC-STD-002 — Internal Supplier Management Standard | Procurement | Record governance criteria applicable to critical suppliers before contracting and during defined reviews | Semiannual | UNCLASSIFIED | Procurement |
