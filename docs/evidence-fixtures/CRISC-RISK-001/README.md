@@ -19,10 +19,10 @@ All organization names, source identifiers, obligation records, control requirem
 
 | File | Language | Role |
 |---|---|---|
-| English canonical edition | English | **In preparation; not yet included in this branch** |
-| `CRISC-RISK-001_CR-001_Synthetic_Evidence_Pack_v0.2.8_PT-BR.md` | Brazilian Portuguese | Localized edition |
+| `CRISC-RISK-001_CR-001_Synthetic_Evidence_Pack_v0.2.8_EN.md` | English | Canonical edition; v0.2.8 Corrected Candidate |
+| `CRISC-RISK-001_CR-001_Synthetic_Evidence_Pack_v0.2.8_PT-BR.md` | Brazilian Portuguese | Localized edition; v0.2.8 Corrected Candidate |
 
-The planned English edition will be canonical for repository documentation. The existing PT-BR source is retained as the localized edition. The English translation is a release prerequisite and is not yet complete in this branch. Before release, both editions must preserve the same identifiers, record values, relationships, status semantics, and inferential limitations; translation must not strengthen or broaden any proposition.
+The English edition is canonical for repository documentation. The PT-BR source is retained as the localized edition. Both complete editions are included in this branch. The English text is a translation of the PT-BR v0.2.8 source; it must preserve the same identifiers, record values, relationships, status semantics, and inferential limitations, without strengthening or broadening any proposition. The final semantic-equivalence review remains a publication gate and must be completed before release.
 
 ## Interpretation constraints
 
@@ -45,7 +45,7 @@ NIST publications are guidance and reference material. ISO standards are copyrig
 
 ## Status and release gates
 
-Current artifact status: **Corrected Candidate**. This branch is a publication-preparation candidate, not a public release. Publication state, owner approval, and calibration freeze are separate governance dimensions.
+Current artifact status: **Corrected Candidate**. This branch is a publication-preparation candidate, not a public release. The English canonical and PT-BR localized editions are both present. Publication state, owner approval, and calibration freeze are separate governance dimensions.
 
 A public repository copy does not itself mean that the fixture has been approved for calibration. The exact version must receive explicit owner approval before it can be marked **FROZEN FOR CALIBRATION**. Any content change after approval requires a new version, a new integrity hash, and a new explicit decision.
 
