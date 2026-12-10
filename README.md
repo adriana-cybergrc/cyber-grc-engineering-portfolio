@@ -59,7 +59,7 @@ This is a target reference architecture. The complete integration of these layer
 
 ## 2.1 CRISC-RISK-001 Synthetic Evidence Fixture
 
-[CRISC-RISK-001 — Synthetic Evidence Fixture](docs/evidence-fixtures/CRISC-RISK-001/README.md) is a documentary demonstration using fictional, synthetic records. It is not audit evidence, a validated CRISC methodology, proof of control implementation or effectiveness, or a claim of conformity with NIST or ISO references. The directory contains the canonical English edition, a PT-BR localized edition, and public contextual references. Its publication state is distinct from owner approval and any calibration freeze.
+[CRISC-RISK-001 — Synthetic Evidence Fixture](docs/evidence-fixtures/CRISC-RISK-001/README.md) is a documentary demonstration using fictional, synthetic records. It is not audit evidence, a validated CRISC methodology, proof of control implementation or effectiveness, or a claim of conformity with NIST or ISO references. The directory contains the PT-BR source edition and public contextual references; the English canonical edition remains a release prerequisite and is not yet included in this candidate branch. Its publication state is distinct from owner approval and any calibration freeze.
 
 ## 3. Existing projects and demonstrations
 
