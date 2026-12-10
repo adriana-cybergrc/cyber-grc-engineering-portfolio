@@ -19,8 +19,8 @@ All organization names, source identifiers, obligation records, control requirem
 
 | File | Language | Role |
 |---|---|---|
-| `CRISC-RISK-001_CR-001_Synthetic_Evidence_Pack_v0.2.8_EN.md` | English | Canonical edition; v0.2.8 Corrected Candidate |
-| `CRISC-RISK-001_CR-001_Synthetic_Evidence_Pack_v0.2.8_PT-BR.md` | Brazilian Portuguese | Localized edition; v0.2.8 Corrected Candidate |
+| [English canonical edition](CRISC-RISK-001_CR-001_Synthetic_Evidence_Pack_v0.2.8_EN.md) | English | v0.2.8 Corrected Candidate |
+| [Brazilian Portuguese localized edition](CRISC-RISK-001_CR-001_Synthetic_Evidence_Pack_v0.2.8_PT-BR.md) | Brazilian Portuguese | v0.2.8 Corrected Candidate |
 
 The English edition is canonical for repository documentation. The PT-BR source is retained as the localized edition. Both complete editions are included in this branch. The English text is a translation of the PT-BR v0.2.8 source; it must preserve the same identifiers, record values, relationships, status semantics, and inferential limitations, without strengthening or broadening any proposition. The final semantic-equivalence review remains a publication gate and must be completed before release.
 
